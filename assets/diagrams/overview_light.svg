@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="600" viewBox="0 0 1560 600" font-family="DejaVu Sans, Verdana, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#404040"/></marker></defs>
+<rect width="1560" height="600" rx="14" fill="#fafafa"/>
+<line x1="540" y1="40" x2="540" y2="550" stroke="#e5e5e5" stroke-width="1"/>
+<line x1="1090" y1="40" x2="1090" y2="550" stroke="#e5e5e5" stroke-width="1"/>
+<text x="270.0" y="52" font-size="15" fill="#0a0a0a" text-anchor="middle" font-weight="bold">Where the bytes live</text>
+<text x="270.0" y="72" font-size="12" fill="#737373" text-anchor="middle" font-weight="normal">RTX 3060 Ti · 38 SMs</text>
+<path d="M215.0,104 L215.0,104 L267.08,228 L162.92000000000002,228 Z" fill="#76b900"/>
+<text x="215" y="194" font-size="12.5" fill="#0a0a0a" text-anchor="middle" font-weight="bold">Registers</text>
+<text x="215" y="211" font-size="11" fill="#0a0a0a" text-anchor="middle" font-weight="normal">on chip</text>
+<line x1="258.8" y1="194" x2="279.08" y2="194" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="285.08" y="192" font-size="14" fill="#0a0a0a" text-anchor="start" font-weight="bold">256 KB per SM</text>
+<text x="285.08" y="210" font-size="11.5" fill="#737373" text-anchor="start" font-weight="normal">private to one thread</text>
+<path d="M159.56,236 L270.44,236 L304.88,318 L125.12,318 Z" fill="#171717"/>
+<text x="215" y="275.0" font-size="14" fill="#fafafa" text-anchor="middle" font-weight="bold">Shared + L1</text>
+<text x="215" y="292.0" font-size="11" fill="#fafafa" text-anchor="middle" font-weight="normal">on chip</text>
+<line x1="293.65999999999997" y1="277.0" x2="316.88" y2="277.0" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="322.88" y="275.0" font-size="14" fill="#0a0a0a" text-anchor="start" font-weight="bold">128 KB per SM</text>
+<text x="322.88" y="293.0" font-size="11.5" fill="#737373" text-anchor="start" font-weight="normal">shared by one block</text>
+<path d="M121.76,326 L308.24,326 L342.68,408 L87.32000000000001,408 Z" fill="#737373"/>
+<text x="215" y="365.0" font-size="14" fill="#fafafa" text-anchor="middle" font-weight="bold">L2 cache</text>
+<text x="215" y="382.0" font-size="11" fill="#fafafa" text-anchor="middle" font-weight="normal">on chip</text>
+<line x1="331.46" y1="367.0" x2="354.68" y2="367.0" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="360.68" y="365.0" font-size="14" fill="#0a0a0a" text-anchor="start" font-weight="bold">4 MB</text>
+<text x="360.68" y="383.0" font-size="11.5" fill="#737373" text-anchor="start" font-weight="normal">shared by every SM</text>
+<path d="M83.96000000000001,416 L346.03999999999996,416 L380.48,498 L49.52000000000001,498 Z" fill="#d4d4d4"/>
+<text x="215" y="455.0" font-size="14" fill="#0a0a0a" text-anchor="middle" font-weight="bold">GDDR6</text>
+<text x="215" y="472.0" font-size="11" fill="#0a0a0a" text-anchor="middle" font-weight="normal">off chip</text>
+<line x1="369.26" y1="457.0" x2="392.48" y2="457.0" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="398.48" y="455.0" font-size="14" fill="#0a0a0a" text-anchor="start" font-weight="bold">8 GB · 448 GB/s</text>
+<text x="398.48" y="473.0" font-size="11.5" fill="#737373" text-anchor="start" font-weight="normal">global memory</text>
+<text x="815.0" y="52" font-size="15" fill="#0a0a0a" text-anchor="middle" font-weight="bold">How the best kernel tiles C</text>
+<text x="815.0" y="72" font-size="12" fill="#737373" text-anchor="middle" font-weight="normal">each block owns a tile of C and walks along K</text>
+<rect x="620" y="210" width="60" height="240" fill="#ffffff" stroke="#a3a3a3" stroke-width="1.5"/>
+<rect x="720" y="120" width="240" height="60" fill="#ffffff" stroke="#a3a3a3" stroke-width="1.5"/>
+<rect x="720" y="210" width="240" height="240" fill="#ffffff" stroke="#a3a3a3" stroke-width="1.5"/>
+<line x1="780.0" y1="210" x2="780.0" y2="450" stroke="#e5e5e5"/>
+<line x1="720" y1="270.0" x2="960" y2="270.0" stroke="#e5e5e5"/>
+<line x1="840.0" y1="210" x2="840.0" y2="450" stroke="#e5e5e5"/>
+<line x1="720" y1="330.0" x2="960" y2="330.0" stroke="#e5e5e5"/>
+<line x1="900.0" y1="210" x2="900.0" y2="450" stroke="#e5e5e5"/>
+<line x1="720" y1="390.0" x2="960" y2="390.0" stroke="#e5e5e5"/>
+<rect x="620" y="270" width="60" height="60" fill="#76b900" fill-opacity="0.14"/>
+<rect x="636" y="270" width="12" height="60" fill="#171717"/>
+<rect x="840" y="120" width="60" height="60" fill="#76b900" fill-opacity="0.14"/>
+<rect x="840" y="136" width="60" height="12" fill="#171717"/>
+<rect x="840" y="270" width="60" height="60" fill="#76b900" fill-opacity="0.14" stroke="#76b900" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="855.0" y1="270" x2="855.0" y2="330" stroke="#76b900" stroke-opacity="0.45"/>
+<line x1="840" y1="285.0" x2="900" y2="285.0" stroke="#76b900" stroke-opacity="0.45"/>
+<line x1="870.0" y1="270" x2="870.0" y2="330" stroke="#76b900" stroke-opacity="0.45"/>
+<line x1="840" y1="300.0" x2="900" y2="300.0" stroke="#76b900" stroke-opacity="0.45"/>
+<line x1="885.0" y1="270" x2="885.0" y2="330" stroke="#76b900" stroke-opacity="0.45"/>
+<line x1="840" y1="315.0" x2="900" y2="315.0" stroke="#76b900" stroke-opacity="0.45"/>
+<rect x="855" y="285" width="15" height="15" fill="#76b900"/>
+<text x="650" y="200" font-size="14" fill="#0a0a0a" text-anchor="middle" font-weight="bold">A</text>
+<text x="708" y="155" font-size="14" fill="#0a0a0a" text-anchor="end" font-weight="bold">B</text>
+<text x="974" y="335.0" font-size="14" fill="#0a0a0a" text-anchor="start" font-weight="bold">C</text>
+<line x1="624" y1="466" x2="674" y2="466" stroke="#404040" stroke-width="1.75" marker-end="url(#head)"/>
+<text x="650" y="484" font-size="11.5" fill="#737373" text-anchor="middle" font-weight="bold">along K</text>
+<line x1="974" y1="124" x2="974" y2="174" stroke="#404040" stroke-width="1.75" marker-end="url(#head)"/>
+<text x="984" y="154" font-size="11.5" fill="#737373" text-anchor="start" font-weight="bold">along K</text>
+<rect x="620" y="499" width="14" height="14" rx="3" fill="#76b900"/>
+<text x="642" y="511" font-size="12.5" fill="#525252" text-anchor="start" font-weight="normal">one thread's 8 × 8 tile, in registers</text>
+<rect x="620" y="521" width="14" height="14" rx="3" fill="#171717"/>
+<text x="642" y="533" font-size="12.5" fill="#525252" text-anchor="start" font-weight="normal">128 × 8 and 8 × 128 slices, in shared memory</text>
+<rect x="620" y="543" width="14" height="14" rx="3" fill="#76b900" fill-opacity="0.14" stroke="#76b900" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="642" y="555" font-size="12.5" fill="#525252" text-anchor="start" font-weight="normal">one block's 128 × 128 tile of C</text>
+<text x="1325.0" y="52" font-size="15" fill="#0a0a0a" text-anchor="middle" font-weight="bold">What it buys</text>
+<text x="1325.0" y="72" font-size="12" fill="#737373" text-anchor="middle" font-weight="normal">4096 × 4096 fp32 SGEMM, share of cuBLAS</text>
+<rect x="1171.0" y="446.13" width="72" height="3.87" rx="5" fill="#737373"/>
+<text x="1207.0" y="436.13" font-size="14" fill="#0a0a0a" text-anchor="middle" font-weight="bold">1.29%</text>
+<text x="1207.0" y="472" font-size="12" fill="#0a0a0a" text-anchor="middle" font-weight="bold">Naive</text>
+<text x="1207.0" y="488" font-size="11.5" fill="#737373" text-anchor="middle" font-weight="normal">kernel</text>
+<rect x="1289.0" y="177.18" width="72" height="272.82" rx="5" fill="#76b900"/>
+<text x="1325.0" y="167.18" font-size="14" fill="#0a0a0a" text-anchor="middle" font-weight="bold">90.94%</text>
+<text x="1325.0" y="472" font-size="12" fill="#0a0a0a" text-anchor="middle" font-weight="bold">Best</text>
+<text x="1325.0" y="488" font-size="11.5" fill="#737373" text-anchor="middle" font-weight="normal">kernel</text>
+<rect x="1407.0" y="150.0" width="72" height="300.0" rx="5" fill="#171717"/>
+<text x="1443.0" y="140.0" font-size="14" fill="#0a0a0a" text-anchor="middle" font-weight="bold">100%</text>
+<text x="1443.0" y="472" font-size="12" fill="#0a0a0a" text-anchor="middle" font-weight="bold">cuBLAS</text>
+<text x="1443.0" y="488" font-size="11.5" fill="#737373" text-anchor="middle" font-weight="normal">cublasSgemm</text>
+<line x1="1161.0" y1="450" x2="1489.0" y2="450" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1325.0" y="526" font-size="12" fill="#0a0a0a" text-anchor="middle" font-weight="bold">70× faster than naive, same arithmetic</text>
+<text x="44" y="582" font-size="11" fill="#737373" text-anchor="start" font-weight="normal">Capacities are hardware figures for the RTX 3060 Ti. Tiles in the middle panel are not to scale. Shares of cuBLAS are measured (scripts/benchmark).</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="840" viewBox="0 0 1240 840" font-family="DejaVu Sans, Verdana, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a3a3a3"/></marker></defs>
+<rect width="1240" height="840" rx="14" fill="#0a0a0a"/>
+<line x1="620.0" y1="40" x2="620.0" y2="770" stroke="#262626" stroke-width="1"/>
+<text x="310.0" y="52" font-size="15" fill="#fafafa" text-anchor="middle" font-weight="bold">Naive kernel</text>
+<text x="310.0" y="72" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="normal">one thread per element of C, operands straight from DRAM</text>
+<rect x="140.0" y="110" width="340" height="72" rx="12" fill="#0a0a0a" stroke="#525252" stroke-width="1.5"/>
+<text x="310.0" y="141.0" font-size="15" fill="#fafafa" text-anchor="middle" font-weight="700">A and B</text>
+<text x="310.0" y="162.0" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="normal">global memory (DRAM)</text>
+<rect x="140.0" y="228" width="340" height="72" rx="12" fill="#0a0a0a" stroke="#525252" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="310.0" y="259.0" font-size="15" fill="#fafafa" text-anchor="middle" font-weight="700">Shared memory</text>
+<text x="310.0" y="280.0" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="normal">not used</text>
+<rect x="140.0" y="346" width="340" height="72" rx="12" fill="#262626" stroke="#262626" stroke-width="1.5"/>
+<text x="310.0" y="377.0" font-size="15" fill="#fafafa" text-anchor="middle" font-weight="700">Registers</text>
+<text x="310.0" y="398.0" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="normal">1 value of A, 1 value of B</text>
+<rect x="140.0" y="464" width="340" height="72" rx="12" fill="#76b900" stroke="#76b900" stroke-width="1.5"/>
+<text x="310.0" y="495.0" font-size="15" fill="#0a0a0a" text-anchor="middle" font-weight="700">1 multiply-add</text>
+<text x="310.0" y="516.0" font-size="12" fill="#1a2e05" text-anchor="middle" font-weight="normal">then both values are dropped</text>
+<rect x="140.0" y="582" width="340" height="72" rx="12" fill="#0a0a0a" stroke="#525252" stroke-width="1.5"/>
+<text x="310.0" y="613.0" font-size="15" fill="#fafafa" text-anchor="middle" font-weight="700">C</text>
+<text x="310.0" y="634.0" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="normal">1 element per thread, written once</text>
+<path d="M140.0,146.0 H114.0 Q104.0,146.0 104.0,156.0 V372.0 Q104.0,382.0 114.0,382.0 H134.0" stroke="#a3a3a3" stroke-width="1.75" fill="none" marker-end="url(#head)"/>
+<text x="92.0" y="264.0" font-size="12" fill="#f87171" text-anchor="middle" font-weight="bold" transform="rotate(-90 92.0 264.0)">a[row][k], b[k][col]</text>
+<line x1="310.0" y1="418" x2="310.0" y2="458" stroke="#a3a3a3" stroke-width="1.75" marker-end="url(#head)"/>
+<line x1="310.0" y1="536" x2="310.0" y2="576" stroke="#a3a3a3" stroke-width="1.75" marker-end="url(#head)"/>
+<text x="322.0" y="560.0" font-size="12" fill="#8fd400" text-anchor="start" font-weight="bold">after 4,096 steps</text>
+<path d="M480.0,500.0 H506.0 Q516.0,500.0 516.0,490.0 V156.0 Q516.0,146.0 506.0,146.0 H486.0" stroke="#a3a3a3" stroke-width="1.75" fill="none" marker-end="url(#head)"/>
+<text x="528.0" y="294.0" font-size="12" fill="#f87171" text-anchor="start" font-weight="bold">next k:</text>
+<text x="528.0" y="310.0" font-size="12" fill="#f87171" text-anchor="start" font-weight="bold">back to</text>
+<text x="528.0" y="326.0" font-size="12" fill="#f87171" text-anchor="start" font-weight="bold">DRAM</text>
+<text x="210.0" y="712" font-size="24" fill="#fafafa" text-anchor="middle" font-weight="bold">2</text>
+<text x="210.0" y="734" font-size="11.5" fill="#a3a3a3" text-anchor="middle" font-weight="normal">global loads per multiply-add</text>
+<text x="410.0" y="712" font-size="24" fill="#fafafa" text-anchor="middle" font-weight="bold">1.29%</text>
+<text x="410.0" y="734" font-size="11.5" fill="#a3a3a3" text-anchor="middle" font-weight="normal">of cuBLAS</text>
+<text x="930.0" y="52" font-size="15" fill="#fafafa" text-anchor="middle" font-weight="bold">Best kernel: vectorized 2D blocktiling</text>
+<text x="930.0" y="72" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="normal">256 threads per 128 × 128 tile of C, staged on chip</text>
+<rect x="760.0" y="110" width="340" height="72" rx="12" fill="#0a0a0a" stroke="#525252" stroke-width="1.5"/>
+<text x="930.0" y="141.0" font-size="15" fill="#fafafa" text-anchor="middle" font-weight="700">A and B</text>
+<text x="930.0" y="162.0" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="normal">global memory (DRAM)</text>
+<rect x="760.0" y="228" width="340" height="72" rx="12" fill="#262626" stroke="#262626" stroke-width="1.5"/>
+<text x="930.0" y="259.0" font-size="15" fill="#fafafa" text-anchor="middle" font-weight="700">Shared memory</text>
+<text x="930.0" y="280.0" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="normal">128 × 8 of A (transposed), 8 × 128 of B</text>
+<rect x="760.0" y="346" width="340" height="72" rx="12" fill="#262626" stroke="#262626" stroke-width="1.5"/>
+<text x="930.0" y="377.0" font-size="15" fill="#fafafa" text-anchor="middle" font-weight="700">Registers</text>
+<text x="930.0" y="398.0" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="normal">8 values of A, 8 of B per thread</text>
+<rect x="760.0" y="464" width="340" height="72" rx="12" fill="#76b900" stroke="#76b900" stroke-width="1.5"/>
+<text x="930.0" y="495.0" font-size="15" fill="#0a0a0a" text-anchor="middle" font-weight="700">Outer product</text>
+<text x="930.0" y="516.0" font-size="12" fill="#1a2e05" text-anchor="middle" font-weight="normal">64 multiply-adds per thread</text>
+<rect x="760.0" y="582" width="340" height="72" rx="12" fill="#0a0a0a" stroke="#525252" stroke-width="1.5"/>
+<text x="930.0" y="613.0" font-size="15" fill="#fafafa" text-anchor="middle" font-weight="700">C</text>
+<text x="930.0" y="634.0" font-size="12" fill="#a3a3a3" text-anchor="middle" font-weight="normal">8 × 8 per thread, float4 stores</text>
+<line x1="930.0" y1="182" x2="930.0" y2="222" stroke="#a3a3a3" stroke-width="1.75" marker-end="url(#head)"/>
+<text x="942.0" y="206.0" font-size="12" fill="#8fd400" text-anchor="start" font-weight="bold">float4, once per block</text>
+<line x1="930.0" y1="300" x2="930.0" y2="340" stroke="#a3a3a3" stroke-width="1.75" marker-end="url(#head)"/>
+<text x="942.0" y="324.0" font-size="12" fill="#8fd400" text-anchor="start" font-weight="bold">16 reads per thread</text>
+<line x1="930.0" y1="418" x2="930.0" y2="458" stroke="#a3a3a3" stroke-width="1.75" marker-end="url(#head)"/>
+<line x1="930.0" y1="536" x2="930.0" y2="576" stroke="#a3a3a3" stroke-width="1.75" marker-end="url(#head)"/>
+<text x="942.0" y="560.0" font-size="12" fill="#8fd400" text-anchor="start" font-weight="bold">after 512 slices</text>
+<path d="M760.0,500.0 H734.0 Q724.0,500.0 724.0,490.0 V392.0 Q724.0,382.0 734.0,382.0 H754.0" stroke="#a3a3a3" stroke-width="1.75" fill="none" marker-end="url(#head)"/>
+<text x="712.0" y="428.0" font-size="12" fill="#8fd400" text-anchor="end" font-weight="bold">next</text>
+<text x="712.0" y="444.0" font-size="12" fill="#8fd400" text-anchor="end" font-weight="bold">column</text>
+<text x="712.0" y="460.0" font-size="12" fill="#8fd400" text-anchor="end" font-weight="bold">(8×)</text>
+<path d="M1100.0,500.0 H1126.0 Q1136.0,500.0 1136.0,490.0 V274.0 Q1136.0,264.0 1126.0,264.0 H1106.0" stroke="#a3a3a3" stroke-width="1.75" fill="none" marker-end="url(#head)"/>
+<text x="1148.0" y="388.0" font-size="12" fill="#8fd400" text-anchor="start" font-weight="bold">next slice</text>
+<text x="1148.0" y="404.0" font-size="12" fill="#8fd400" text-anchor="start" font-weight="bold">of K</text>
+<text x="1148.0" y="420.0" font-size="12" fill="#8fd400" text-anchor="start" font-weight="bold">(512×)</text>
+<text x="830.0" y="712" font-size="24" fill="#fafafa" text-anchor="middle" font-weight="bold">1/64</text>
+<text x="830.0" y="734" font-size="11.5" fill="#a3a3a3" text-anchor="middle" font-weight="normal">global loads per multiply-add</text>
+<text x="1030.0" y="712" font-size="24" fill="#fafafa" text-anchor="middle" font-weight="bold">90.94%</text>
+<text x="1030.0" y="734" font-size="11.5" fill="#a3a3a3" text-anchor="middle" font-weight="normal">of cuBLAS</text>
+<rect x="316.79999999999995" y="777" width="14" height="14" rx="4" fill="#0a0a0a" stroke="#525252" stroke-width="1.5"/>
+<text x="338.79999999999995" y="789" font-size="12.5" fill="#a3a3a3" text-anchor="start" font-weight="normal">Global memory</text>
+<rect x="450.4" y="777" width="14" height="14" rx="4" fill="#262626" stroke="#262626" stroke-width="1.5"/>
+<text x="472.4" y="789" font-size="12.5" fill="#a3a3a3" text-anchor="start" font-weight="normal">On chip: shared memory, registers</text>
+<rect x="728.0" y="777" width="14" height="14" rx="4" fill="#76b900" stroke="#76b900" stroke-width="1.5"/>
+<text x="750.0" y="789" font-size="12.5" fill="#a3a3a3" text-anchor="start" font-weight="normal">The math</text>
+<rect x="825.6" y="777" width="14" height="14" rx="4" fill="#0a0a0a" stroke="#525252" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="847.6" y="789" font-size="12.5" fill="#a3a3a3" text-anchor="start" font-weight="normal">Not used</text>
+<text x="44" y="822" font-size="11" fill="#a3a3a3" text-anchor="start" font-weight="normal">Loads count float values requested from global memory, before any caching. 4096 × 4096 × 4096, so K = 4,096 and the best kernel steps through K in 512 slices of 8.</text>
+</svg>
