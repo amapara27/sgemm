@@ -1,4 +1,4 @@
-<h1 align="center">SGEMM: Single Precision General Matrix Multiplication from Scratch in CUDA</h1>
+<h1 align="center">SGEMM CUDA Kernels: Single Precision General Matrix Multiplication in CUDA</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/CUDA-C%2B%2B-76B900?logo=nvidia&logoColor=white" alt="CUDA">
